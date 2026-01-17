@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Espace Client - GO'UP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><strong>GO'UP</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="programmesDropdown" role="button" data-bs-toggle="dropdown">Programmes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="booster-impact.html">Booster Impact</a></li>
+                            <li><a class="dropdown-item" href="cafe-motivation.html">Café Motivation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-goup btn-sm text-white ms-2 active" href="client.html">Espace Client</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 120px 0 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1><i class="fas fa-user-circle me-3"></i>Espace Client</h1>
+                    <p class="lead">Gérez vos demandes de services et suivez vos prestations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Dashboard -->
+    <section class="section">
+        <div class="container">
+            <!-- Tabs -->
+            <ul class="nav nav-tabs mb-4" id="clientTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active" id="demande-tab" data-bs-toggle="tab" data-bs-target="#demande" type="button">
+                        <i class="fas fa-plus-circle me-2"></i>Nouvelle Demande
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="suivi-tab" data-bs-toggle="tab" data-bs-target="#suivi" type="button">
+                        <i class="fas fa-tasks me-2"></i>Suivi des Prestations
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link" id="historique-tab" data-bs-toggle="tab" data-bs-target="#historique" type="button">
+                        <i class="fas fa-history me-2"></i>Historique
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="clientTabsContent">
+                <!-- Nouvelle Demande -->
+                <div class="tab-pane fade show active" id="demande" role="tabpanel">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Demander un Service</h3>
+                            <form id="demandeServiceForm">
+                                <div class="mb-3">
+                                    <label class="form-label">Type de Service *</label>
+                                    <select class="form-select" required>
+                                        <option value="">Sélectionnez un service</option>
+                                        <option>Communication Digitale & Marketing</option>
+                                        <option>Couverture Digitale & Événementielle</option>
+                                        <option>Développement Web & Mobile</option>
+                                        <option>Formations & Renforcement de Capacités</option>
+                                        <option>Services Juridiques</option>
+                                        <option>Services Agricoles & Aquacoles</option>
+                                    </select>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Nom complet *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Entreprise/Organisation</label>
+                                        <input type="text" class="form-control">
+                                    </div>
+                                </div>
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Email *</label>
+                                        <input type="email" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Téléphone *</label>
+                                        <input type="tel" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Description du Projet *</label>
+                                    <textarea class="form-control" rows="5" required placeholder="Décrivez votre projet, vos besoins et vos attentes"></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Budget estimé (optionnel)</label>
+                                    <input type="text" class="form-control" placeholder="Montant en FCFA">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Délai souhaité</label>
+                                    <input type="text" class="form-control" placeholder="Ex: 2 semaines, 1 mois, etc.">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Pièces jointes (optionnel)</label>
+                                    <input type="file" class="form-control" multiple>
+                                    <small class="text-muted">Formats acceptés: PDF, DOC, DOCX, JPG, PNG (max 5MB par fichier)</small>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" required>
+                                        <label class="form-check-label">
+                                            J'accepte les conditions générales de service *
+                                        </label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-goup btn-lg w-100">Envoyer la Demande</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Suivi des Prestations -->
+                <div class="tab-pane fade" id="suivi" role="tabpanel">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Mes Prestations en Cours</h3>
+                            
+                            <!-- Exemple de prestation -->
+                            <div class="card mb-3" style="border-left: 4px solid var(--orange-goup);">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <div>
+                                            <h5 class="mb-1">Développement Site Web</h5>
+                                            <p class="text-muted mb-0 small">Référence: #CMD-2024-001</p>
+                                        </div>
+                                        <span class="badge bg-warning text-dark">En cours</span>
+                                    </div>
+                                    <p class="mb-2">Création d'un site web vitrine pour une association</p>
+                                    <div class="progress mb-2" style="height: 8px;">
+                                        <div class="progress-bar bg-warning" role="progressbar" style="width: 60%"></div>
+                                    </div>
+                                    <small class="text-muted">60% complété - Date de livraison prévue: 15 Avril 2024</small>
+                                </div>
+                            </div>
+
+                            <div class="card mb-3" style="border-left: 4px solid var(--orange-goup);">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <div>
+                                            <h5 class="mb-1">Formation Marketing Digital</h5>
+                                            <p class="text-muted mb-0 small">Référence: #CMD-2024-002</p>
+                                        </div>
+                                        <span class="badge bg-info">Planifié</span>
+                                    </div>
+                                    <p class="mb-2">Formation en marketing digital pour une équipe de 10 personnes</p>
+                                    <div class="progress mb-2" style="height: 8px;">
+                                        <div class="progress-bar bg-info" role="progressbar" style="width: 20%"></div>
+                                    </div>
+                                    <small class="text-muted">20% complété - Date de début: 1er Mai 2024</small>
+                                </div>
+                            </div>
+
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle me-2"></i>
+                                Vous n'avez pas encore de prestation en cours. <a href="#demande" class="alert-link" onclick="document.getElementById('demande-tab').click()">Faites une demande</a> pour commencer.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Historique -->
+                <div class="tab-pane fade" id="historique" role="tabpanel">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Historique des Prestations</h3>
+                            
+                            <div class="card mb-3" style="border-left: 4px solid var(--gris-clair);">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <div>
+                                            <h5 class="mb-1">Communication Réseaux Sociaux</h5>
+                                            <p class="text-muted mb-0 small">Référence: #CMD-2023-045</p>
+                                        </div>
+                                        <span class="badge bg-success">Terminé</span>
+                                    </div>
+                                    <p class="mb-2">Gestion des réseaux sociaux pendant 3 mois</p>
+                                    <small class="text-muted">Terminé le 15 Décembre 2023</small>
+                                </div>
+                            </div>
+
+                            <div class="card mb-3" style="border-left: 4px solid var(--gris-clair);">
+                                <div class="card-body">
+                                    <div class="d-flex justify-content-between align-items-start mb-2">
+                                        <div>
+                                            <h5 class="mb-1">Couverture Événement</h5>
+                                            <p class="text-muted mb-0 small">Référence: #CMD-2023-042</p>
+                                        </div>
+                                        <span class="badge bg-success">Terminé</span>
+                                    </div>
+                                    <p class="mb-2">Couverture photo et vidéo d'un événement</p>
+                                    <small class="text-muted">Terminé le 10 Novembre 2023</small>
+                                </div>
+                            </div>
+
+                            <div class="alert alert-info">
+                                <i class="fas fa-info-circle me-2"></i>
+                                Votre historique de prestations s'affichera ici une fois vos projets terminés.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="section section-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <i class="fas fa-headset" style="font-size: 3rem; color: var(--orange-goup); margin-bottom: 1rem;"></i>
+                        <h5>Support Client</h5>
+                        <p class="text-muted">Notre équipe est disponible pour vous accompagner</p>
+                        <a href="contact.html" class="btn btn-goup-outline btn-sm">Nous Contacter</a>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <i class="fas fa-file-invoice" style="font-size: 3rem; color: var(--orange-goup); margin-bottom: 1rem;"></i>
+                        <h5>Facturation</h5>
+                        <p class="text-muted">Accédez à vos factures et devis en ligne</p>
+                        <button class="btn btn-goup-outline btn-sm" disabled>Bientôt disponible</button>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="text-center">
+                        <i class="fas fa-credit-card" style="font-size: 3rem; color: var(--orange-goup); margin-bottom: 1rem;"></i>
+                        <h5>Paiement en Ligne</h5>
+                        <p class="text-muted">Paiement sécurisé par carte bancaire</p>
+                        <button class="btn btn-goup-outline btn-sm" disabled>Bientôt disponible</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>GO'UP</h5>
+                    <p>Agence et label dédié au développement, à l'innovation sociale et à la valorisation des compétences des jeunes.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programmes</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="booster-impact.html">Booster Impact</a></li>
+                        <li><a href="cafe-motivation.html">Café Motivation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Pikine 15m, Saint-Louis, Sénégal</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 78 751 63 74</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 76 879 50 56</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up.sn221@gmail.com</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up221@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GO'UP. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

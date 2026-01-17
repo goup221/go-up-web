@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formations - GO'UP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><strong>GO'UP</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="programmesDropdown" role="button" data-bs-toggle="dropdown">Programmes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="booster-impact.html">Booster Impact</a></li>
+                            <li><a class="dropdown-item" href="cafe-motivation.html">Café Motivation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-goup btn-sm text-white ms-2" href="client.html">Espace Client</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 120px 0 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1>Nos Formations</h1>
+                    <p class="lead">Renforcez vos compétences avec nos formations professionnelles</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formations Catalogue -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Catalogue de Formations</h2>
+            <p class="section-subtitle">Découvrez nos programmes de formation adaptés à vos besoins</p>
+
+            <div class="row">
+                <!-- Marketing Digital -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-bullhorn" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Marketing Digital</h4>
+                            <p class="card-text">Maîtrisez les outils et stratégies du marketing digital : réseaux sociaux, SEO, publicité en ligne, email marketing.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Stratégie digitale</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gestion des réseaux sociaux</li>
+                                <li><i class="fas fa-check text-success me-2"></i>SEO & SEA</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Analytics</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Développement Web -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-code" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Développement Web & Mobile</h4>
+                            <p class="card-text">Apprenez à créer des sites web et applications mobiles modernes et performantes.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>HTML, CSS, JavaScript</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Frameworks modernes</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Développement mobile</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Bases de données</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bureautique -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-laptop" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Bureautique Informatique</h4>
+                            <p class="card-text">Maîtrisez les outils bureautiques essentiels : Word, Excel, PowerPoint, outils collaboratifs.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Suite Microsoft Office</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Outils Google Workspace</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gestion de fichiers</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Outils collaboratifs</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-user-tie" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Soft Skills & Leadership</h4>
+                            <p class="card-text">Développez vos compétences comportementales et votre leadership pour exceller professionnellement.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Communication</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Leadership</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gestion du temps</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Travail d'équipe</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SRAJ -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-heart" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">SRAJ</h4>
+                            <p class="card-text">Formation sur la Santé Reproductive et les Droits des Adolescents et des Jeunes.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Santé reproductive</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Droits des jeunes</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Sensibilisation</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Prévention</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- DSR -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-shield-alt" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Développement Social et Résilience (DSR)</h4>
+                            <p class="card-text">Renforcez la résilience communautaire et le développement social durable.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Résilience communautaire</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Développement durable</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gestion de projets sociaux</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Impact social</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aquaculture -->
+                <div class="col-lg-4 col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body">
+                            <div class="text-center mb-3">
+                                <i class="fas fa-fish" style="font-size: 3rem; color: var(--orange-goup);"></i>
+                            </div>
+                            <h4 class="card-title">Aquaculture</h4>
+                            <p class="card-text">Formation complète en aquaculture et gestion de fermes piscicoles.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="fas fa-check text-success me-2"></i>Techniques d'élevage</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Gestion de fermes</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Production d'aliments</li>
+                                <li><i class="fas fa-check text-success me-2"></i>Commercialisation</li>
+                            </ul>
+                            <button class="btn btn-goup w-100" data-bs-toggle="modal" data-bs-target="#inscriptionModal">S'inscrire</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Approche Pédagogique -->
+    <section class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Notre Approche</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h4><i class="fas fa-users text-warning me-2"></i>Le Cercle Évolutif</h4>
+                            <p>Interactivité et participation active, apprentissage progressif et intelligence collective pour un développement optimal des compétences.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h4><i class="fas fa-hands-helping text-warning me-2"></i>Learning by Doing</h4>
+                            <p>Apprentissage par la pratique, mise en situation réelle et résolution de problèmes concrets pour développer des compétences opérationnelles.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Inscription -->
+    <div class="modal fade" id="inscriptionModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Inscription à la Formation</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="inscriptionForm">
+                        <div class="mb-3">
+                            <label class="form-label">Formation *</label>
+                            <select class="form-select" required>
+                                <option value="">Sélectionnez une formation</option>
+                                <option>Marketing Digital</option>
+                                <option>Développement Web & Mobile</option>
+                                <option>Bureautique Informatique</option>
+                                <option>Soft Skills & Leadership</option>
+                                <option>SRAJ</option>
+                                <option>Développement Social et Résilience (DSR)</option>
+                                <option>Aquaculture</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Nom complet *</label>
+                            <input type="text" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Email *</label>
+                            <input type="email" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Téléphone *</label>
+                            <input type="tel" class="form-control" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">Message (optionnel)</label>
+                            <textarea class="form-control" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-goup w-100">Envoyer la demande</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>GO'UP</h5>
+                    <p>Agence et label dédié au développement, à l'innovation sociale et à la valorisation des compétences des jeunes.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programmes</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="booster-impact.html">Booster Impact</a></li>
+                        <li><a href="cafe-motivation.html">Café Motivation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Pikine 15m, Saint-Louis, Sénégal</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 78 751 63 74</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 76 879 50 56</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up.sn221@gmail.com</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up221@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GO'UP. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

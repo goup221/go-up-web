@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Actualités - GO'UP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><strong>GO'UP</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="programmesDropdown" role="button" data-bs-toggle="dropdown">Programmes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="booster-impact.html">Booster Impact</a></li>
+                            <li><a class="dropdown-item" href="cafe-motivation.html">Café Motivation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link active" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-goup btn-sm text-white ms-2" href="client.html">Espace Client</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 120px 0 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1>Blog & Actualités</h1>
+                    <p class="lead">Restez informé de nos dernières actualités, événements et conseils</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="text-center mb-5">
+                <div class="btn-group" role="group">
+                    <button type="button" class="btn btn-goup-outline filter-btn active" data-filter="all" onclick="filterItems('all')">Tous</button>
+                    <button type="button" class="btn btn-goup-outline filter-btn" data-filter="actualites" onclick="filterItems('actualites')">Actualités</button>
+                    <button type="button" class="btn btn-goup-outline filter-btn" data-filter="formations" onclick="filterItems('formations')">Formations</button>
+                    <button type="button" class="btn btn-goup-outline filter-btn" data-filter="programmes" onclick="filterItems('programmes')">Programmes</button>
+                    <button type="button" class="btn btn-goup-outline filter-btn" data-filter="conseils" onclick="filterItems('conseils')">Conseils</button>
+                </div>
+            </div>
+
+            <div class="row">
+                <!-- Article 1 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="actualites">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--orange-goup), #c55a12); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-newspaper text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Actualités</span>
+                            <h5 class="card-title">Lancement de la nouvelle session Booster Impact</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>15 Mars 2024</p>
+                            <p class="card-text">Nous sommes ravis d'annoncer le lancement de la nouvelle édition du programme Booster Impact. Inscrivez-vous dès maintenant !</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 2 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="formations">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--bleu-nuit-goup), #2a2a3a); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-graduation-cap text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Formations</span>
+                            <h5 class="card-title">Nouvelles formations en Marketing Digital</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>10 Mars 2024</p>
+                            <p class="card-text">Découvrez notre nouveau programme de formation en marketing digital avec des modules pratiques et des cas réels.</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 3 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="programmes">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--orange-goup), #c55a12); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-coffee text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Programmes</span>
+                            <h5 class="card-title">Café Motivation : Retour sur la dernière session</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>5 Mars 2024</p>
+                            <p class="card-text">Un résumé de notre dernière session Café Motivation avec des témoignages inspirants et des moments forts.</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 4 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="conseils">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--bleu-nuit-goup), #2a2a3a); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-lightbulb text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Conseils</span>
+                            <h5 class="card-title">5 conseils pour développer votre présence digitale</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>28 Février 2024</p>
+                            <p class="card-text">Découvrez nos meilleurs conseils pour améliorer votre visibilité en ligne et développer votre marque personnelle.</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 5 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="actualites">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--orange-goup), #c55a12); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-trophy text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Actualités</span>
+                            <h5 class="card-title">Cérémonie de remise des attestations 2024</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>20 Février 2024</p>
+                            <p class="card-text">Célébration des participants du programme Booster Impact avec remise des attestations et présentation des projets.</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Article 6 -->
+                <div class="col-lg-4 col-md-6 mb-4 filter-item" data-category="conseils">
+                    <div class="blog-card">
+                        <div class="card-img-top" style="background: linear-gradient(135deg, var(--bleu-nuit-goup), #2a2a3a); height: 200px; display: flex; align-items: center; justify-content: center;">
+                            <i class="fas fa-handshake text-white" style="font-size: 4rem;"></i>
+                        </div>
+                        <div class="card-body">
+                            <span class="badge badge-goup mb-2">Conseils</span>
+                            <h5 class="card-title">Comment créer un réseau professionnel efficace</h5>
+                            <p class="blog-meta"><i class="fas fa-calendar me-1"></i>15 Février 2024</p>
+                            <p class="card-text">Les meilleures pratiques pour développer votre réseau professionnel et créer des opportunités durables.</p>
+                            <a href="#" class="btn btn-goup-outline btn-sm">Lire la suite</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pagination -->
+            <nav aria-label="Page navigation" class="mt-5">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1">Précédent</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Suivant</a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="section section-dark">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center text-white">
+                    <h2 class="mb-3">Restez Informé</h2>
+                    <p class="lead mb-4">Abonnez-vous à notre newsletter pour recevoir nos dernières actualités</p>
+                    <form class="row g-3 justify-content-center">
+                        <div class="col-md-8">
+                            <input type="email" class="form-control form-control-lg" placeholder="Votre email">
+                        </div>
+                        <div class="col-md-4">
+                            <button type="submit" class="btn btn-goup btn-lg w-100">S'abonner</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>GO'UP</h5>
+                    <p>Agence et label dédié au développement, à l'innovation sociale et à la valorisation des compétences des jeunes.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programmes</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="booster-impact.html">Booster Impact</a></li>
+                        <li><a href="cafe-motivation.html">Café Motivation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Pikine 15m, Saint-Louis, Sénégal</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 78 751 63 74</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 76 879 50 56</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up.sn221@gmail.com</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up221@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GO'UP. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+

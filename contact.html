@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - GO'UP</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/lightbox.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html"><strong>GO'UP</strong></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">À Propos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="formations.html">Formations</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="programmesDropdown" role="button" data-bs-toggle="dropdown">Programmes</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="booster-impact.html">Booster Impact</a></li>
+                            <li><a class="dropdown-item" href="cafe-motivation.html">Café Motivation</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Galerie</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-goup btn-sm text-white ms-2" href="client.html">Espace Client</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero-section" style="padding: 120px 0 80px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center hero-content">
+                    <h1>Contactez-nous</h1>
+                    <p class="lead">Nous sommes là pour répondre à toutes vos questions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="row">
+                <!-- Contact Info -->
+                <div class="col-lg-4 mb-4">
+                    <div class="card-goup h-100">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Informations de Contact</h3>
+                            
+                            <div class="mb-4">
+                                <div class="d-flex align-items-start mb-3">
+                                    <i class="fas fa-map-marker-alt text-warning me-3 mt-1" style="font-size: 1.5rem;"></i>
+                                    <div>
+                                        <h5>Adresse</h5>
+                                        <p class="text-muted mb-0">Pikine 15m<br>Saint-Louis, Sénégal</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-start mb-3">
+                                    <i class="fas fa-phone text-warning me-3 mt-1" style="font-size: 1.5rem;"></i>
+                                    <div>
+                                        <h5>Téléphone</h5>
+                                        <p class="text-muted mb-0">
+                                            <a href="tel:+221787516374" class="text-decoration-none">+221 78 751 63 74</a><br>
+                                            <a href="tel:+221768795056" class="text-decoration-none">+221 76 879 50 56</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="d-flex align-items-start mb-3">
+                                    <i class="fas fa-envelope text-warning me-3 mt-1" style="font-size: 1.5rem;"></i>
+                                    <div>
+                                        <h5>Email</h5>
+                                        <p class="text-muted mb-0">
+                                            <a href="mailto:go.up.sn221@gmail.com" class="text-decoration-none">go.up.sn221@gmail.com</a><br>
+                                            <a href="mailto:go.up221@gmail.com" class="text-decoration-none">go.up221@gmail.com</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="social-links mt-4">
+                                <h5 class="mb-3">Suivez-nous</h5>
+                                <a href="#" class="me-3" style="font-size: 1.5rem;"><i class="fab fa-facebook-f"></i></a>
+                                <a href="#" class="me-3" style="font-size: 1.5rem;"><i class="fab fa-twitter"></i></a>
+                                <a href="#" class="me-3" style="font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                                <a href="#" class="me-3" style="font-size: 1.5rem;"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="col-lg-8 mb-4">
+                    <div class="card-goup">
+                        <div class="card-body p-4">
+                            <h3 class="mb-4">Envoyez-nous un Message</h3>
+                            <form id="contactForm">
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Nom *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <label class="form-label">Prénom *</label>
+                                        <input type="text" class="form-control" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Email *</label>
+                                    <input type="email" class="form-control" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Téléphone</label>
+                                    <input type="tel" class="form-control">
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Sujet *</label>
+                                    <select class="form-select" required>
+                                        <option value="">Sélectionnez un sujet</option>
+                                        <option>Demande d'information</option>
+                                        <option>Inscription à une formation</option>
+                                        <option>Demande de service</option>
+                                        <option>Candidature programme</option>
+                                        <option>Partenariat</option>
+                                        <option>Autre</option>
+                                    </select>
+                                </div>
+                                <div class="mb-3">
+                                    <label class="form-label">Message *</label>
+                                    <textarea class="form-control" rows="6" required></textarea>
+                                </div>
+                                <div class="mb-3">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" required>
+                                        <label class="form-check-label">
+                                            J'accepte que mes données soient utilisées pour répondre à ma demande *
+                                        </label>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-goup btn-lg w-100">Envoyer le Message</button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section (Placeholder) -->
+    <section class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Notre Localisation</h2>
+            <div class="row">
+                <div class="col-12">
+                    <div class="card-goup">
+                        <div class="card-body p-0">
+                            <div style="background: linear-gradient(135deg, var(--gris-clair), #e0e0e0); height: 400px; display: flex; align-items: center; justify-content: center;">
+                            <div class="text-center">
+                                <i class="fas fa-map-marked-alt" style="font-size: 4rem; color: var(--orange-goup); margin-bottom: 1rem;"></i>
+                                <h4>Pikine 15m, Saint-Louis, Sénégal</h4>
+                                <p class="text-muted">Carte interactive à intégrer (Google Maps, OpenStreetMap, etc.)</p>
+                            </div>
+                        </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>GO'UP</h5>
+                    <p>Agence et label dédié au développement, à l'innovation sociale et à la valorisation des compétences des jeunes.</p>
+                    <div class="social-links mt-3">
+                        <a href="#" class="me-3"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="me-3"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Liens Rapides</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À Propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="formations.html">Formations</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h5>Programmes</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="booster-impact.html">Booster Impact</a></li>
+                        <li><a href="cafe-motivation.html">Café Motivation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h5>Contact</h5>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i>Pikine 15m, Saint-Louis, Sénégal</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 78 751 63 74</li>
+                        <li><i class="fas fa-phone me-2"></i>+221 76 879 50 56</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up.sn221@gmail.com</li>
+                        <li><i class="fas fa-envelope me-2"></i>go.up221@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GO'UP. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
+
